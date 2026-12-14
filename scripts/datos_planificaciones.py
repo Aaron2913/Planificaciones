@@ -9,16 +9,16 @@ Reglas:
 - Los temas no se repiten.
 - Las destrezas pueden repetirse, pero siempre se copian literalmente
   desde DESTREZAS.
-- Cada plan está pensado para dos períodos de 45 minutos.
+- Cada plan está pensado para dos períodos de 40 minutos.
 """
 
 META = {
     "institucion": "UNIDAD EDUCATIVA “CRISTO REY”",
     "universidad": "UNIVERSIDAD TÉCNICA DE MANABÍ",
     "carrera": "Pedagogía de las ciencias experimentales de la Matemática y Física",
-    "docente": "Lcda. Campoverde Gaona Allyson",
+    "docente": "Lic. Allyson Campoverde Gaona",
     "anio_lectivo": "2026",
-    "periodos": "Dos periodos de 45 minutos",
+    "periodos": "Dos periodos de 40 minutos",
 }
 
 # ---------------------------------------------------------------------------
@@ -425,27 +425,33 @@ NEE = {
 BIBLIO = {
     ("Física", "1ero BGU"): [
         "Ministerio de Educación del Ecuador. (2021). Física 1: Texto del estudiante. "
-        "Primero de Bachillerato General Unificado. Editorial Don Bosco.",
+        "Primero de Bachillerato General Unificado. Editorial Don Bosco.\n"
+        "https://app.box.com/s/g31s2fim21z2dmj4cgavc8cn0fuf9vkk",
     ],
     ("Física", "2do BGU"): [
         "Ministerio de Educación del Ecuador. (2021). Física 2: Texto del estudiante. "
-        "Segundo de Bachillerato General Unificado. Editorial Don Bosco.",
+        "Segundo de Bachillerato General Unificado. Editorial Don Bosco.\n"
+        "https://app.box.com/s/v7pdvsbg7rg3zcjvhwn4s85p641ih3ki",
     ],
     ("Física", "3ero BGU"): [
         "Ministerio de Educación del Ecuador. (2021). Física 3: Texto del estudiante. "
-        "Tercero de Bachillerato General Unificado. Editorial Don Bosco.",
+        "Tercero de Bachillerato General Unificado. Editorial Don Bosco.\n"
+        "https://app.box.com/s/g31s2fim21z2dmj4cgavc8cn0fuf9vkk",
     ],
     ("Matemática", "10mo EGB"): [
         "Ministerio de Educación del Ecuador. (2021). Matemática 10: Texto del "
-        "estudiante. Décimo año de Educación General Básica. Editorial Don Bosco.",
+        "estudiante. Décimo año de Educación General Básica. Editorial Don Bosco.\n"
+        "https://app.box.com/s/58pwvz94vcs1ha8b2xj8w047ttxztgns",
     ],
     ("Matemática", "2do BGU"): [
         "Ministerio de Educación del Ecuador. (2021). Matemática 2: Texto del "
-        "estudiante. Segundo de Bachillerato General Unificado. Editorial Don Bosco.",
+        "estudiante. Segundo de Bachillerato General Unificado. Editorial Don Bosco.\n"
+        "https://app.box.com/s/bcmg0mfm0f8fcn1g6silhzioray9iuwo",
     ],
     ("Matemática", "3ero BGU"): [
         "Ministerio de Educación del Ecuador. (2021). Matemática 3: Texto del "
-        "estudiante. Tercero de Bachillerato General Unificado. Editorial Don Bosco.",
+        "estudiante. Tercero de Bachillerato General Unificado. Editorial Don Bosco.\n"
+        "https://app.box.com/s/6shdd9nlbe1bnrj6i3532xg4et3jp3r9",
     ],
 }
 
@@ -454,7 +460,7 @@ PLANES = [
         "id": 1,
         "slug": "aplicaciones-de-las-leyes-de-newton",
         "tema": "Aplicaciones de las leyes de Newton",
-        "area": "Ciencias naturales",
+        "area": "Ciencias Naturales",
         "asignatura": "Física",
         "grado": "3ero BGU",
         "paralelo": "A, B",
@@ -873,7 +879,7 @@ PLANES = [
         "id": 6,
         "slug": "movimiento-rectilineo-uniforme",
         "tema": "Movimiento rectilíneo uniforme (MRU)",
-        "area": "Ciencias naturales",
+        "area": "Ciencias Naturales",
         "asignatura": "Física",
         "grado": "1ero BGU",
         "paralelo": "A, B",
@@ -961,7 +967,7 @@ PLANES = [
         "id": 7,
         "slug": "movimiento-circular-uniforme",
         "tema": "Movimiento circular uniforme (MCU)",
-        "area": "Ciencias naturales",
+        "area": "Ciencias Naturales",
         "asignatura": "Física",
         "grado": "2do BGU",
         "paralelo": "A, B",
@@ -980,7 +986,7 @@ PLANES = [
         ),
         "destreza": "CN.F.5.1.12",
         "eje": "La protección del medio ambiente",
-        "fecha": "Miércoles, 18 de noviembre de 2026",
+        "fecha": "Miércoles, 18 de noviembre del 2026",
         "recursos": [
             "Texto de Física de 2.º BGU.",
             "Cuerda corta.",
@@ -1048,7 +1054,7 @@ PLANES = [
         "id": 8,
         "slug": "primera-ley-de-newton-ley-de-la-inercia",
         "tema": "Primera ley de Newton: ley de la inercia",
-        "area": "Ciencias naturales",
+        "area": "Ciencias Naturales",
         "asignatura": "Física",
         "grado": "1ero BGU",
         "paralelo": "A, B",
@@ -1134,7 +1140,7 @@ PLANES = [
         "id": 9,
         "slug": "segunda-ley-de-newton",
         "tema": "Segunda ley de Newton",
-        "area": "Ciencias naturales",
+        "area": "Ciencias Naturales",
         "asignatura": "Física",
         "grado": "2do BGU",
         "paralelo": "A, B",
@@ -1219,7 +1225,7 @@ PLANES = [
         "id": 10,
         "slug": "segunda-ley-de-kepler",
         "tema": "Segunda ley de Kepler (ley de las áreas)",
-        "area": "Ciencias naturales",
+        "area": "Ciencias Naturales",
         "asignatura": "Física",
         "grado": "3ero BGU",
         "paralelo": "A, B",
@@ -1301,7 +1307,7 @@ PLANES = [
         "id": 11,
         "slug": "movimiento-rectilineo-uniformemente-variado",
         "tema": "Movimiento rectilíneo uniformemente variado (MRUV)",
-        "area": "Ciencias naturales",
+        "area": "Ciencias Naturales",
         "asignatura": "Física",
         "grado": "1ero BGU",
         "paralelo": "A, B",
@@ -1386,7 +1392,7 @@ PLANES = [
         "id": 12,
         "slug": "caida-libre-y-lanzamiento-vertical",
         "tema": "Caída libre y lanzamiento vertical",
-        "area": "Ciencias naturales",
+        "area": "Ciencias Naturales",
         "asignatura": "Física",
         "grado": "1ero BGU",
         "paralelo": "A, B",
@@ -1473,7 +1479,7 @@ PLANES = [
         "id": 13,
         "slug": "tercera-ley-de-newton-accion-y-reaccion",
         "tema": "Tercera ley de Newton: acción y reacción",
-        "area": "Ciencias naturales",
+        "area": "Ciencias Naturales",
         "asignatura": "Física",
         "grado": "1ero BGU",
         "paralelo": "A, B",
@@ -1819,7 +1825,7 @@ PLANES = [
         "id": 17,
         "slug": "ley-de-gravitacion-universal",
         "tema": "Ley de gravitación universal",
-        "area": "Ciencias naturales",
+        "area": "Ciencias Naturales",
         "asignatura": "Física",
         "grado": "3ero BGU",
         "paralelo": "A, B",
@@ -1905,7 +1911,7 @@ PLANES = [
         "id": 18,
         "slug": "primera-ley-de-kepler",
         "tema": "Primera ley de Kepler",
-        "area": "Ciencias naturales",
+        "area": "Ciencias Naturales",
         "asignatura": "Física",
         "grado": "3ero BGU",
         "paralelo": "A, B",
@@ -1992,7 +1998,7 @@ PLANES = [
         "id": 19,
         "slug": "fuerza-centripeta-en-curvas-y-peraltes",
         "tema": "Fuerza centrípeta en curvas y peraltes",
-        "area": "Ciencias naturales",
+        "area": "Ciencias Naturales",
         "asignatura": "Física",
         "grado": "2do BGU",
         "paralelo": "A, B",
@@ -2511,3 +2517,4 @@ PLANES = [
         ],
     },
 ]
+

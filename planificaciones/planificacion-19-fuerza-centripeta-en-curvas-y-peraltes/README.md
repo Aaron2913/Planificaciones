@@ -9,8 +9,8 @@
 
 | Campo | Detalle |
 |---|---|
-| **Docente** | Lcda. Campoverde Gaona Allyson |
-| **Área** | Ciencias naturales |
+| **Docente** | Lic. Allyson Campoverde Gaona |
+| **Área** | Ciencias Naturales |
 | **Asignatura** | Física |
 | **Grado / curso** | 2do BGU |
 | **Paralelo** | A, B |
@@ -34,7 +34,7 @@ CE.CN.F.5.3. Determina mediante representaciones gráficas de un punto situado e
 
 | Eje transversal | Períodos | Fecha |
 |---|---|---|
-| La protección del medio ambiente | Dos periodos de 45 minutos | Miércoles, 30 de septiembre de 2026 |
+| La protección del medio ambiente | Dos periodos de 40 minutos | Miércoles, 30 de septiembre de 2026 |
 
 ### Actividades
 
@@ -182,6 +182,7 @@ CE.CN.F.5.3. Determina mediante representaciones gráficas de un punto situado e
 ## Bibliografía
 
 - Ministerio de Educación del Ecuador. (2021). Física 2: Texto del estudiante. Segundo de Bachillerato General Unificado. Editorial Don Bosco.
+https://app.box.com/s/v7pdvsbg7rg3zcjvhwn4s85p641ih3ki
 - Ministerio de Educación del Ecuador. (2025). Currículo priorizado de Bachillerato con énfasis en competencias comunicacionales, matemáticas, digitales y socioemocionales. https://educacion.gob.ec/wp-content/uploads/downloads/2025/08/Curriculo-Priorizado-Bachillerato.pdf
 - Ministerio de Educación del Ecuador. (2013). Guía de adaptaciones curriculares para la educación inclusiva. https://educacion.gob.ec/wp-content/uploads/downloads/2019/05/Guia-de-adaptaciones-curriculares-para-educacion-inclusiva.pdf
 - Ministerio de Educación del Ecuador. (2023). Orientaciones para el inicio del año escolar para el régimen Costa-Galápagos 2023–2024. https://recursos.educacion.gob.ec/wp-content/uploads/2023/05/orientaciones-inicio-escolar-costa-galapagos.pdf
@@ -190,5 +191,5 @@ CE.CN.F.5.3. Determina mediante representaciones gráficas de un punto situado e
 
 | ELABORADO | REVISADO | APROBADO |
 |---|---|---|
-| Allyson Cristhina Campoverde Gaona | Tutor(a) de Prácticas: PHD. Montenegro León Sandra Elizabeth | Docente Supervisor(a): Ing. Katia Flores |
+| Allyson Campoverde Gaona | Tutor(a) de Prácticas: PHD. Montenegro León Sandra Elizabeth | Docente Supervisor(a): Ing. Katia Flores |
 | Firma: | Firma: | Firma: |

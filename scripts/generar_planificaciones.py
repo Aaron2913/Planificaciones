@@ -110,9 +110,9 @@ def validar() -> None:
     if len(PLANES) != 24:
         errores.append(f"Se esperaban 24 planificaciones y hay {len(PLANES)}.")
 
-    if "45" not in META.get("periodos", ""):
+    if "40" not in META.get("periodos", ""):
         errores.append(
-            "META['periodos'] debe indicar dos períodos de 45 minutos; "
+            "META['periodos'] debe indicar dos períodos de 40 minutos; "
             f"valor actual: {META.get('periodos')!r}."
         )
 
@@ -267,7 +267,8 @@ def render_plan(plan: dict) -> str:
     add("| Campo | Detalle |")
     add("|---|---|")
     add(f"| **Docente** | {tabla_celda(META['docente'])} |")
-    add(f"| **Área** | {tabla_celda(plan['area'])} |")
+    area = "Ciencias Naturales" if plan["asignatura"] == "Física" else plan["area"]
+    add(f"| **Área** | {tabla_celda(area)} |")
     add(f"| **Asignatura** | {tabla_celda(plan['asignatura'])} |")
     add(f"| **Grado / curso** | {tabla_celda(plan['grado'])} |")
     add(f"| **Paralelo** | {tabla_celda(plan['paralelo'])} |")
@@ -426,7 +427,7 @@ def render_plan(plan: dict) -> str:
     add("| ELABORADO | REVISADO | APROBADO |")
     add("|---|---|---|")
     add(
-        "| Allyson Cristhina Campoverde Gaona | Tutor(a) de Prácticas: PHD. "
+        "| Allyson Campoverde Gaona | Tutor(a) de Prácticas: PHD. "
         "Montenegro León Sandra Elizabeth | Docente Supervisor(a): Ing. Katia Flores |"
     )
     add("| Firma: | Firma: | Firma: |")
@@ -443,7 +444,7 @@ def render_indice() -> str:
     add("")
     add(
         "Repositorio con **24 planificaciones de clase** desarrolladas para dos "
-        "períodos de **45 minutos** cada una. Todas mantienen la estructura "
+        "períodos de **40 minutos** cada una. Todas mantienen la estructura "
         "institucional de la Unidad Educativa “Cristo Rey” y la Universidad Técnica "
         "de Manabí."
     )

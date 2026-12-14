@@ -9,7 +9,7 @@
 
 | Campo | Detalle |
 |---|---|
-| **Docente** | Lcda. Campoverde Gaona Allyson |
+| **Docente** | Lic. Allyson Campoverde Gaona |
 | **Área** | Matemática |
 | **Asignatura** | Matemática |
 | **Grado / curso** | 10mo EGB |
@@ -34,7 +34,7 @@ CE.M.4.2. Emplea las relaciones de orden, las propiedades algebraicas de las ope
 
 | Eje transversal | Períodos | Fecha |
 |---|---|---|
-| La protección del medio ambiente | Dos periodos de 45 minutos | Miércoles, 10 de noviembre de 2026 |
+| La protección del medio ambiente | Dos periodos de 40 minutos | Miércoles, 10 de noviembre de 2026 |
 
 ### Actividades
 
@@ -179,6 +179,7 @@ CE.M.4.2. Emplea las relaciones de orden, las propiedades algebraicas de las ope
 ## Bibliografía
 
 - Ministerio de Educación del Ecuador. (2021). Matemática 10: Texto del estudiante. Décimo año de Educación General Básica. Editorial Don Bosco.
+https://app.box.com/s/58pwvz94vcs1ha8b2xj8w047ttxztgns
 - Ministerio de Educación del Ecuador. (2025). Currículo priorizado con énfasis en competencias comunicacionales, matemáticas, digitales y socioemocionales. Educación General Básica, Subnivel Medio.
 - Ministerio de Educación del Ecuador. (2013). Guía de adaptaciones curriculares para la educación inclusiva. https://educacion.gob.ec/wp-content/uploads/downloads/2019/05/Guia-de-adaptaciones-curriculares-para-educacion-inclusiva.pdf
 - Ministerio de Educación del Ecuador. (2023). Orientaciones para el inicio del año escolar para el régimen Costa-Galápagos 2023–2024. https://recursos.educacion.gob.ec/wp-content/uploads/2023/05/orientaciones-inicio-escolar-costa-galapagos.pdf
@@ -187,5 +188,5 @@ CE.M.4.2. Emplea las relaciones de orden, las propiedades algebraicas de las ope
 
 | ELABORADO | REVISADO | APROBADO |
 |---|---|---|
-| Allyson Cristhina Campoverde Gaona | Tutor(a) de Prácticas: PHD. Montenegro León Sandra Elizabeth | Docente Supervisor(a): Ing. Katia Flores |
+| Allyson Campoverde Gaona | Tutor(a) de Prácticas: PHD. Montenegro León Sandra Elizabeth | Docente Supervisor(a): Ing. Katia Flores |
 | Firma: | Firma: | Firma: |

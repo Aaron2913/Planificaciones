@@ -32,7 +32,7 @@ preguntas ni con un borrador.
 ```text
 Actúa como docente de la carrera Pedagogía de las Ciencias Experimentales de la
 Matemática y Física de la Universidad Técnica de Manabí, en prácticas en la
-Unidad Educativa “Cristo Rey”, y como agente de código con acceso a este
+Unidad Educativa "Cristo Rey", y como agente de código con acceso a este
 repositorio.
 
 OBJETIVO
@@ -71,17 +71,17 @@ PASOS OBLIGATORIOS
    `scripts/contenido_ampliado_1.py`, `_2.py` o `_3.py`, según el id.
 6. Ejecuta `python scripts/generar_planificaciones.py`.
 7. Verifica que se hayan creado los 24 README, que los temas no se repitan, que
-   todos digan “Dos periodos de 45 minutos” y que el índice tenga 24 enlaces.
+   todos digan "Dos periodos de 40 minutos" y que el índice tenga 24 enlaces.
 8. Si la validación falla, corrige los datos y vuelve a ejecutar. No dejes el
    repositorio en un estado incompleto.
 
 REGLAS DE CONTENIDO
-- Institución: UNIDAD EDUCATIVA “CRISTO REY”.
+- Institución: UNIDAD EDUCATIVA "CRISTO REY".
 - Universidad: UNIVERSIDAD TÉCNICA DE MANABÍ.
 - Carrera: Pedagogía de las ciencias experimentales de la Matemática y Física.
-- Docente: Lcda. Campoverde Gaona Allyson.
+- Docente: Lic. Allyson Campoverde Gaona.
 - Año lectivo: 2026.
-- Cada plan es para dos períodos de 45 minutos.
+- Cada plan es para dos períodos de 40 minutos.
 - Los temas no se repiten; las destrezas sí pueden repetirse.
 - Cada plan incluye las fases: Experiencia, Reflexión, Conceptualización y
   Aplicación.
@@ -116,7 +116,7 @@ VALORES POR DEFECTO
 ESTRUCTURA EXACTA DEL ARCHIVO
 # Plan de clase N.º NN: TEMA
 
-> **UNIDAD EDUCATIVA “CRISTO REY”**
+> **UNIDAD EDUCATIVA "CRISTO REY"**
 > **UNIVERSIDAD TÉCNICA DE MANABÍ**
 > Pedagogía de las ciencias experimentales de la Matemática y Física
 > **Año lectivo:** 2026
@@ -132,7 +132,7 @@ Texto literal de la destreza.
 ### Criterio de evaluación e indicador
 Criterio literal e indicador literal.
 
-Tabla con: Eje transversal, Períodos (“Dos periodos de 45 minutos”), Fecha.
+Tabla con: Eje transversal, Períodos ("Dos periodos de 40 minutos"), Fecha.
 
 ### Actividades
 #### Experiencia
@@ -320,7 +320,7 @@ El generador comprueba, antes de escribir:
 4. Que cada plan tenga todos los campos obligatorios.
 5. Que las listas de actividades, recursos, indicadores y rúbrica no estén vacías.
 6. Que exista bibliografía para la combinación asignatura/curso.
-7. Que los períodos indiquen 45 minutos.
+7. Que los períodos indiquen 40 minutos.
 8. Que cada plan tenga contexto, indicadores contextualizados, ejemplo de clase y
    ejercicio de evaluación con enunciado, pasos, respuesta y consigna.
 9. Que cada NEE tenga ajustes para experiencia, reflexión, conceptualización,
@@ -336,7 +336,7 @@ Si alguna validación falla, no escribe archivos y muestra la lista de errores.
 - [ ] El índice `planificaciones/README.md` enlaza a los 24 archivos.
 - [ ] Todos los temas son distintos.
 - [ ] Todas las destrezas están escritas de forma literal y con su código.
-- [ ] Todos los planes dicen “Dos periodos de 45 minutos”.
+- [ ] Todos los planes dicen "Dos periodos de 40 minutos".
 - [ ] Todos incluyen Experiencia, Reflexión, Conceptualización y Aplicación.
 - [ ] La conceptualización tiene contexto y un ejercicio resuelto completo.
 - [ ] Los indicadores de logro tienen contexto y son observables.

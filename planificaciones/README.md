@@ -1,6 +1,6 @@
 # Planificaciones de clase 2026
 
-Repositorio con **24 planificaciones de clase** desarrolladas para dos períodos de **45 minutos** cada una. Todas mantienen la estructura institucional de la Unidad Educativa “Cristo Rey” y la Universidad Técnica de Manabí.
+Repositorio con **24 planificaciones de clase** desarrolladas para dos períodos de **40 minutos** cada una. Todas mantienen la estructura institucional de la Unidad Educativa “Cristo Rey” y la Universidad Técnica de Manabí.
 
 ## Características del conjunto
 
@@ -32,7 +32,7 @@ El contenido editable está en `scripts/datos_planificaciones.py` y en `scripts/
 | 04 | [Factorización por agrupación de términos](planificacion-04-factorizacion-por-agrupacion-de-terminos/README.md) | Matemática | 10mo EGB | `M.4.1.33` | Viernes, 6 de noviembre de 2026 |
 | 05 | [Multiplicación y división en notación científica](planificacion-05-multiplicacion-y-division-en-notacion-cientifica/README.md) | Matemática | 10mo EGB | `M.4.1.34` | Miércoles, 10 de noviembre de 2026 |
 | 06 | [Movimiento rectilíneo uniforme (MRU)](planificacion-06-movimiento-rectilineo-uniforme/README.md) | Física | 1ero BGU | `CN.F.5.1.1` | Miércoles, 16 de noviembre de 2026 |
-| 07 | [Movimiento circular uniforme (MCU)](planificacion-07-movimiento-circular-uniforme/README.md) | Física | 2do BGU | `CN.F.5.1.12` | Miércoles, 18 de noviembre de 2026 |
+| 07 | [Movimiento circular uniforme (MCU)](planificacion-07-movimiento-circular-uniforme/README.md) | Física | 2do BGU | `CN.F.5.1.12` | Miércoles, 18 de noviembre del 2026 |
 | 08 | [Primera ley de Newton: ley de la inercia](planificacion-08-primera-ley-de-newton-ley-de-la-inercia/README.md) | Física | 1ero BGU | `CN.F.5.1.16` | Viernes, 20 de noviembre de 2026 |
 | 09 | [Segunda ley de Newton](planificacion-09-segunda-ley-de-newton/README.md) | Física | 2do BGU | `CN.F.5.1.17` | Viernes, 27 de noviembre de 2026 |
 | 10 | [Segunda ley de Kepler (ley de las áreas)](planificacion-10-segunda-ley-de-kepler/README.md) | Física | 3ero BGU | `CN.F.5.4.2` | Miércoles, 16 de noviembre de 2026 |

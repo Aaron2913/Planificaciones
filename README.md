@@ -1,11 +1,11 @@
 # Planificaciones de clase 2026
 
-Repositorio de **24 planificaciones de clase** para la Unidad Educativa “Cristo
-Rey”, elaboradas como parte de las prácticas de la carrera Pedagogía de las
+Repositorio de **24 planificaciones de clase** para la Unidad Educativa "Cristo
+Rey", elaboradas como parte de las prácticas de la carrera Pedagogía de las
 Ciencias Experimentales de la Matemática y Física de la Universidad Técnica de
 Manabí.
 
-Cada plan está pensado para **dos períodos de 45 minutos**, tiene un tema
+Cada plan está pensado para **dos períodos de 40 minutos**, tiene un tema
 distinto y mantiene la estructura institucional de datos informativos,
 planificación, adaptaciones curriculares, bibliografía y firmas. Incluye contexto
 y ejercicio resuelto en la conceptualización, indicadores contextualizados y un

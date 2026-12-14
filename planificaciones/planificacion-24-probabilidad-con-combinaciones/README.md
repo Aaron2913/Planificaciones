@@ -9,7 +9,7 @@
 
 | Campo | Detalle |
 |---|---|
-| **Docente** | Lcda. Campoverde Gaona Allyson |
+| **Docente** | Lic. Allyson Campoverde Gaona |
 | **Área** | Matemática |
 | **Asignatura** | Matemática |
 | **Grado / curso** | 3ero BGU |
@@ -34,7 +34,7 @@ CE.M.5.10. Emplea técnicas de conteo y teoría de probabilidades para calcular 
 
 | Eje transversal | Períodos | Fecha |
 |---|---|---|
-| La formación de una ciudadanía democrática | Dos periodos de 45 minutos | Viernes, 16 de octubre de 2026 |
+| La formación de una ciudadanía democrática | Dos periodos de 40 minutos | Viernes, 16 de octubre de 2026 |
 
 ### Actividades
 
@@ -181,6 +181,7 @@ CE.M.5.10. Emplea técnicas de conteo y teoría de probabilidades para calcular 
 ## Bibliografía
 
 - Ministerio de Educación del Ecuador. (2021). Matemática 3: Texto del estudiante. Tercero de Bachillerato General Unificado. Editorial Don Bosco.
+https://app.box.com/s/6shdd9nlbe1bnrj6i3532xg4et3jp3r9
 - Ministerio de Educación del Ecuador. (2025). Currículo priorizado de Bachillerato con énfasis en competencias comunicacionales, matemáticas, digitales y socioemocionales. https://educacion.gob.ec/wp-content/uploads/downloads/2025/08/Curriculo-Priorizado-Bachillerato.pdf
 - Ministerio de Educación del Ecuador. (2013). Guía de adaptaciones curriculares para la educación inclusiva. https://educacion.gob.ec/wp-content/uploads/downloads/2019/05/Guia-de-adaptaciones-curriculares-para-educacion-inclusiva.pdf
 - Ministerio de Educación del Ecuador. (2023). Orientaciones para el inicio del año escolar para el régimen Costa-Galápagos 2023–2024. https://recursos.educacion.gob.ec/wp-content/uploads/2023/05/orientaciones-inicio-escolar-costa-galapagos.pdf
@@ -189,5 +190,5 @@ CE.M.5.10. Emplea técnicas de conteo y teoría de probabilidades para calcular 
 
 | ELABORADO | REVISADO | APROBADO |
 |---|---|---|
-| Allyson Cristhina Campoverde Gaona | Tutor(a) de Prácticas: PHD. Montenegro León Sandra Elizabeth | Docente Supervisor(a): Ing. Katia Flores |
+| Allyson Campoverde Gaona | Tutor(a) de Prácticas: PHD. Montenegro León Sandra Elizabeth | Docente Supervisor(a): Ing. Katia Flores |
 | Firma: | Firma: | Firma: |
