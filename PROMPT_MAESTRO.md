@@ -190,10 +190,69 @@ RESULTADO ESPERADO
 - `scripts/contenido_ampliado_1.py`, `_2.py` o `_3.py` actualizados con el
   contexto, los indicadores, el ejemplo de clase, el ejercicio de evaluación y los
   ajustes de la NEE.
+- 24 documentos DOCX en `documentos/`, con el mismo formato institucional de los
+  PDFs de las planificaciones 1 a 10: datos informativos, matriz de planificación,
+  adaptación curricular, bibliografía y firmas.
+- `documentos/README.md` actualizado con los 24 enlaces a los DOCX.
+- El generador `scripts/generar_docs_planificaciones.py` ejecutado sin errores.
 - Validación ejecutada sin errores.
 
 Empieza ahora. No hagas preguntas: analiza el repositorio, decide y escribe los
 archivos.
+```
+
+---
+
+## Prompt adicional para generar los documentos DOCX
+
+```text
+Actúa como agente de código con acceso al repositorio y genera documentos DOCX
+completos de las 24 planificaciones.
+
+Lee los PDFs de las planificaciones 1 a 10 como referencia visual e institucional.
+No uses el Markdown como estructura principal; el archivo DOCX debe parecerse al
+plan de clase institucional observado en esos PDFs:
+
+- Encabezado con PLAN DE CLASE, institución, universidad, carrera y año lectivo.
+- Datos informativos en tabla.
+- Número y título completo de unidad y bloque curricular.
+- Tabla de destreza y criterio con indicador oficial.
+- Tabla de eje transversal, períodos y fecha.
+- Tabla principal con actividades, recursos, indicadores de logro y actividad de
+  evaluación.
+- Experiencia, reflexión, conceptualización y aplicación completas.
+- Conceptualización con contexto real y ejercicio resuelto completo.
+- Aplicación con ejercicios graduados y verificación.
+- Evaluación con ejercicio resuelto distinto, consigna equivalente, técnica,
+  instrumento y rúbrica.
+- Adaptación curricular de grado 2 en tabla amplia, ajustando los momentos,
+  recursos e indicadores sin modificar la destreza oficial.
+- Usa la plantilla `Formato PLAN DE CLASE 8vo.docx` como base.
+- Inserta el logo institucional real en la celda superior izquierda de cada
+  documento.
+- Conserva los tamaños de las filas y columnas, los encabezados amarillos y la
+  distribución visual de la plantilla.
+- Usa letra Arial de tamaño aproximado a 9–10 puntos en el cuerpo y la tipografía
+  institucional visible en el encabezado. No reduzca el texto a una presentación
+  compacta ni cambie la distribución a bloques Markdown.
+- Separa la planificación principal, las adaptaciones y la bibliografía en páginas
+  distintas mediante saltos de página, evitando que todo el contenido quede
+  comprimido en una sola tabla o en solo 4 páginas.
+- La destreza, el criterio y el indicador oficial deben mantenerse como texto
+  curricular, sin negritas adicionales ni reformulación.
+- Bibliografía y firmas elaborada, revisada y aprobada.
+
+Usa todos los datos completos de PLANES y contenido_ampliado. No omitas ejemplos,
+procedimientos, respuestas, consignas, criterios ni ajustes por llenar menos
+espacio. Deja únicamente los datos institucionales variables —número, título de
+unidad y bloque— definidos para cada plan. Los documentos deben quedar listos
+para revisión y firma.
+
+Crea `scripts/generar_docs_planificaciones.py`, guarda los archivos en
+`documentos/planificacion-NN-tema.docx`, crea `documentos/README.md` con los 24
+enlaces y ejecuta el generador. Verifica que existan exactamente 24 DOCX y que
+cada archivo pueda abrirse con python-docx y contenga los títulos institucionales,
+la estructura de planificación y la adaptación curricular.
 ```
 
 ---
@@ -243,6 +302,9 @@ fácil revisarlo y corregirlo:
   ajustes de la NEE por momento.
 - `scripts/generar_planificaciones.py`: validación y renderizado de los
   `README.md`.
+- `scripts/generar_docs_planificaciones.py`: genera los 24 documentos DOCX con
+  la estructura institucional utilizada en los PDFs de las planificaciones 1 a
+  10. Los documentos quedan en `documentos/`.
 
 Para regenerar todo:
 

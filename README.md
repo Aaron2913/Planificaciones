@@ -18,6 +18,8 @@ ejercicio de evaluación resuelto, distinto de la experiencia y de la aplicació
 - [Generador de los archivos Markdown](scripts/generar_planificaciones.py)
 - [Datos editables de las planificaciones](scripts/datos_planificaciones.py)
 - [Contenido ampliado de las planificaciones](scripts/contenido_ampliado.py)
+- [Documentos DOCX institucionales](documentos/README.md)
+- [Generador de los documentos DOCX](scripts/generar_docs_planificaciones.py)
 
 ## Cómo regenerar los archivos
 
